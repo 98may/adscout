@@ -1,6 +1,6 @@
 ---
 title: 'TS-GEAR: Taobao Shangou GEnerative Ad Retrieval'
-source_url: https://arxiv.org/abs/2611.12180v1
+source_url: https://arxiv.org/abs/2611.12180v2
 company: bytedance
 date: '2026-11-09'
 evidence_tier: 1
